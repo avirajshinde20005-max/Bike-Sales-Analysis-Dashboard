@@ -1,2 +1,2 @@
-# Bike-Sales-Analysis-Dashboard
-Excel-based Bike Sales Dashboard showcasing data cleaning, Pivot Tables, Pivot Charts, and interactive Slicers for sales analysis
+# Bike-Sales-Analysis-Dashboard 
+Interactive Excel dashboard analyzing bike sales data using Pivot Tables, Charts, Slicers, and data cleaning techniques to uncover customer purchasing trends.
